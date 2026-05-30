@@ -64,7 +64,8 @@ class HoverMenuItemState extends State<HoverMenuItem> {
                 style: TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.bold,
-                  color: isHovering ? Colors.black : Colors.black54, 
+                  color: isHovering ? Colors.black : Colors.black54,
+                  fontFamily: GoogleFonts.caveat().fontFamily,
                 ),
               ),
               const SizedBox(width: 20),

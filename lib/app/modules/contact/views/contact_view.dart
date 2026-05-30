@@ -1,4 +1,4 @@
-import 'package:finsight_app/app/widgets/base_layout.dart';
+import 'package:finsight_app/app/widgets/navigation/base_layout.dart';
 import 'package:flutter/material.dart';
 
 import 'package:get/get.dart';

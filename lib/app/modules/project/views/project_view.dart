@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../controllers/project_controller.dart';
-import '../../../widgets/base_layout.dart';
+import '../../../widgets/navigation/base_layout.dart';
 
 class ProjectView extends GetView<ProjectController> {
   const ProjectView({super.key});

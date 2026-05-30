@@ -29,7 +29,7 @@ class BaseLayout extends StatelessWidget {
           ),
 
           Obx(() => Positioned(
-            top: 0,
+            top: 20,
             left: 0,
             right: 0,
             height: toolbarHeight + paddingTop,
@@ -68,7 +68,7 @@ class BaseLayout extends StatelessWidget {
           )),
 
           Positioned(
-            top: 0,
+            top: 20,
             left: 0,
             right: 0,
             child: SafeArea(

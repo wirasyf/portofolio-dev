@@ -1,5 +1,5 @@
-import 'package:finsight_app/app/widgets/hover_navbar.dart';
-import 'package:finsight_app/app/widgets/transition.dart';
+import 'package:finsight_app/app/widgets/navigation/hover_navbar.dart';
+import 'package:finsight_app/app/widgets/navigation/transition.dart';
 import 'package:flutter/material.dart';
 
 class NavbarItem extends StatelessWidget {
