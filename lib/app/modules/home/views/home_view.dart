@@ -1,22 +1,35 @@
+import 'package:finsight_app/app/constant/app_color.dart';
 import 'package:flutter/material.dart';
+import '../../../widgets/base_layout.dart';
 
-import 'package:get/get.dart';
-
-import '../controllers/home_controller.dart';
-
-class HomeView extends GetView<HomeController> {
+class HomeView extends StatelessWidget {
   const HomeView({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('HomeView'),
-        centerTitle: true,
-      ),
-      body: const Center(
-        child: Text(
-          'HomeView is working',
-          style: TextStyle(fontSize: 20),
+    final screenHeight = MediaQuery.of(context).size.height;
+    final paddingTop = MediaQuery.of(context).padding.top;
+    final toolbarHeight = kToolbarHeight;
+
+    // Bungkus dengan BaseLayout
+    return BaseLayout(
+      child: SingleChildScrollView(
+        child: Column(
+          children: [
+            Container(
+              height: screenHeight - (toolbarHeight + paddingTop),
+              width: double.infinity,
+              alignment: Alignment.center,
+              child: const Text(
+                'Home Content',
+                style: TextStyle(
+                  fontSize: 32,
+                  fontWeight: FontWeight.bold,
+                  color: AppColor.primaryBlack,
+                ),
+              ),
+            ),
+          ],
         ),
       ),
     );
